@@ -2399,12 +2399,12 @@ DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🌧️ 4°C · Bewolkt en enige tijd regen
 DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 4°C (voelt als -3°C)\n
- 💨 Wind: Z 3 bft\n🌧️ Neerslag: 7.7mm (95%)\n☀️ UV-index: 0\n
+ 💨 Wind: Z 3 bft\n🌧️ Neerslag: 9.3mm (95%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-amsterdam-weeronline@cal
@@ -2412,38 +2412,38 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:☁️ 6°C · Grijze wereld door mist of mistflarden
 DESCRIPTION:Grijze wereld door mist of mistflarden\n\n🌡️ 6°C (voelt a
- ls -2°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 0.1mm (5%)\n☀️ UV-ind
+ ls -1°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 0.1mm (5%)\n☀️ UV-ind
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:☁️ 7°C · Geregeld zon\, maar ook enkele wolken
-DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 7°C (voelt al
- s -2°C)\n💨 Wind: Z 4 bft\n🌧️ Neerslag: 0.3mm (10%)\n☀️ UV-ind
+SUMMARY:☁️ 6°C · Geregeld zon\, maar ook enkele wolken
+DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 6°C (voelt al
+ s -1°C)\n💨 Wind: Z 4 bft\n🌧️ Neerslag: 0.9mm (30%)\n☀️ UV-ind
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:🌧️ 10°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 10°C (voelt als 1°C)\n
- 💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 7.3mm (90%)\n☀️ UV-index: 0\n
+SUMMARY:🌧️ 9°C · Bewolkt en enige tijd regen
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 9°C (voelt als 1°C)\n
+ 💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 4.6mm (85%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-amsterdam-weeronline@cal
@@ -2451,12 +2451,12 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:⛅ 9°C · Geregeld zon\, maar ook enkele wolken
 DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 9°C (voelt al
- s 2°C)\n💨 Wind: NNO 3 bft\n🌧️ Neerslag: 0.5mm (15%)\n☀️ UV-in
- dex: 0\n📍 weeronline.nl
+ s 1°C)\n💨 Wind: NO 2 bft\n🌧️ Neerslag: 0.3mm (10%)\n☀️ UV-ind
+ ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-amsterdam-weeronline@cal
@@ -2468,8 +2468,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 6°C (voelt al
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-amsterdam-weeronline@cal
@@ -2481,8 +2481,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 4°C (voelt al
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-amsterdam-weeronline@cal
@@ -2494,8 +2494,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 5°C (voelt al
  ndex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-amsterdam-weeronline@cal
@@ -2504,11 +2504,11 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:☁️ 5°C · Geregeld zon\, maar ook enkele wolken
 DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 5°C (voelt al
  s -2°C)\n💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 0.5mm (15%)\n☀️ UV-i
- ndex: 1\n📍 weeronline.nl
+ ndex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-amsterdam-weeronline@cal
@@ -2520,8 +2520,8 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 1\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-amsterdam-weeronline@cal
@@ -2533,8 +2533,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 7°C (voelt al
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-amsterdam-weeronline@cal
@@ -2546,21 +2546,21 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:🌦️ 7°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
- -2°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 2.4mm (70%)\n☀️ UV-ind
+SUMMARY:🌦️ 6°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 6°C (voelt als 
+ -1°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 2.4mm (70%)\n☀️ UV-ind
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-amsterdam-weeronline@cal
@@ -2568,12 +2568,12 @@ DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🌧️ 7°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
- -1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 3.7mm (80%)\n☀️ UV-index
+ -1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 3.7mm (80%)\n☀️ UV-index
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-amsterdam-weeronline@cal
@@ -2585,8 +2585,8 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-amsterdam-weeronline@cal
@@ -2598,7 +2598,7 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135453Z
-LAST-MODIFIED:20261129T135453Z
+DTSTAMP:20261129T215933Z
+LAST-MODIFIED:20261129T215933Z
 END:VEVENT
 END:VCALENDAR

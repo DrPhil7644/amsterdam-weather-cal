@@ -2317,51 +2317,51 @@ DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🌧️ 4°C · Bewolkt en enige tijd regen
 DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 4°C (voelt als -4°C)\n
- 💨 Wind: Z 3 bft\n🌧️ Neerslag: 7.5mm (95%)\n☀️ UV-index: 0\n
+ 💨 Wind: Z 3 bft\n🌧️ Neerslag: 7.8mm (95%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-leiden-weeronline@cal
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-SUMMARY:☁️ 7°C · Uitgestrekte wolkenvelden\, amper zon
-DESCRIPTION:Uitgestrekte wolkenvelden\, amper zon\n\n🌡️ 7°C (voelt al
- s -1°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 0.1mm (5%)\n☀️ UV-inde
+SUMMARY:☁️ 7°C · Grijze wereld door mist of mistflarden
+DESCRIPTION:Grijze wereld door mist of mistflarden\n\n🌡️ 7°C (voelt a
+ ls 0°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 0.2mm (5%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-leiden-weeronline@cal
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:☁️ 7°C · Geregeld zon\, maar ook enkele wolken
-DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 7°C (voelt al
- s -1°C)\n💨 Wind: Z 4 bft\n🌧️ Neerslag: 0.3mm (5%)\n☀️ UV-inde
- x: 0\n📍 weeronline.nl
+SUMMARY:🌦️ 7°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
+ -1°C)\n💨 Wind: Z 4 bft\n🌧️ Neerslag: 1.3mm (45%)\n☀️ UV-index
+ : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-leiden-weeronline@cal
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🌧️ 10°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 10°C (voelt als 2°C)\n
- 💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 7.2mm (90%)\n☀️ UV-index: 0\n
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 10°C (voelt als 1°C)\n
+ 💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 5.5mm (90%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-leiden-weeronline@cal
@@ -2369,12 +2369,12 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:⛅ 9°C · Geregeld zon\, maar ook enkele wolken
 DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 9°C (voelt al
- s 2°C)\n💨 Wind: NNO 3 bft\n🌧️ Neerslag: 0.5mm (15%)\n☀️ UV-in
- dex: 0\n📍 weeronline.nl
+ s 1°C)\n💨 Wind: NO 2 bft\n🌧️ Neerslag: 0.3mm (10%)\n☀️ UV-ind
+ ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-leiden-weeronline@cal
@@ -2386,8 +2386,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 6°C (voelt al
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-leiden-weeronline@cal
@@ -2399,8 +2399,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 5°C (voelt al
  dex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-leiden-weeronline@cal
@@ -2412,8 +2412,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 5°C (voelt al
  dex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-leiden-weeronline@cal
@@ -2422,11 +2422,11 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:☁️ 5°C · Geregeld zon\, maar ook enkele wolken
 DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 5°C (voelt al
  s -1°C)\n💨 Wind: Z 2 bft\n🌧️ Neerslag: 0.5mm (15%)\n☀️ UV-ind
- ex: 1\n📍 weeronline.nl
+ ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-leiden-weeronline@cal
@@ -2438,8 +2438,8 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 1\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-leiden-weeronline@cal
@@ -2451,8 +2451,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 7°C (voelt al
  dex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-leiden-weeronline@cal
@@ -2464,8 +2464,8 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-leiden-weeronline@cal
@@ -2477,8 +2477,8 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-leiden-weeronline@cal
@@ -2486,12 +2486,12 @@ DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🌧️ 7°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
- -1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 3.9mm (85%)\n☀️ UV-index
- : 0\n📍 weeronline.nl
+ 0°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 3.9mm (85%)\n☀️ UV-index:
+  0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-leiden-weeronline@cal
@@ -2503,8 +2503,8 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-leiden-weeronline@cal
@@ -2516,7 +2516,7 @@ DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261129T135456Z
-LAST-MODIFIED:20261129T135456Z
+DTSTAMP:20261129T215936Z
+LAST-MODIFIED:20261129T215936Z
 END:VEVENT
 END:VCALENDAR
