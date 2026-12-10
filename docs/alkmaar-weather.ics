@@ -2539,26 +2539,26 @@ UID:2026-12-10-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🌧️ 11°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 1°C)\n
- 💨 Wind: WNW 5 bft\n🌧️ Neerslag: 6.3mm (90%)\n☀️ UV-index: 0\n
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 2°C)\n
+ 💨 Wind: W 5 bft\n🌧️ Neerslag: 6.0mm (90%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:☁️ 8°C · Geregeld zon\, maar ook enkele wolken
-DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 8°C (voelt al
- s 1°C)\n💨 Wind: NW 5 bft\n🌧️ Neerslag: 1.0mm (35%)\n☀️ UV-ind
- ex: 0\n📍 weeronline.nl
+SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
+ 1°C)\n💨 Wind: NW 5 bft\n🌧️ Neerslag: 1.2mm (40%)\n☀️ UV-index
+ : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-alkmaar-weeronline@cal
@@ -2566,64 +2566,64 @@ DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- -1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 1.4mm (50%)\n☀️ UV-index
+ -1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 1.1mm (35%)\n☀️ UV-index
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:🌧️ 9°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 9°C (voelt als -1°C)\n
- 💨 Wind: WNW 4 bft\n🌧️ Neerslag: 6.3mm (90%)\n☀️ UV-index: 0\n
+SUMMARY:🌧️ 10°C · Bewolkt en enige tijd regen
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 10°C (voelt als -1°C)\
+ n💨 Wind: WNW 4 bft\n🌧️ Neerslag: 4.6mm (85%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:🌧️ 8°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 8°C (voelt als 2°C)\n
- 💨 Wind: Z 3 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-index: 0\n
+SUMMARY:🌧️ 9°C · Bewolkt en enige tijd regen
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 9°C (voelt als 3°C)\n
+ 💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:🌧️ 11°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 3°C)\n
- 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 4.2mm (85%)\n☀️ UV-index: 0\n
+SUMMARY:🌧️ 12°C · Bewolkt en enige tijd regen
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 12°C (voelt als 4°C)\n
+ 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 3.0mm (80%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:🌧️ 11°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 11°C (voelt als
-  4°C)\n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 4.6mm (85%)\n☀️ UV-inde
- x: 0\n📍 weeronline.nl
+SUMMARY:🌧️ 11°C · Bewolkt en enige tijd regen
+DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 4°C)\n
+ 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 5.6mm (90%)\n☀️ UV-index: 0\n
+ 📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-alkmaar-weeronline@cal
@@ -2631,12 +2631,12 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 3°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 5.5mm (90%)\n☀️ UV-inde
+ 3°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 5.6mm (90%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-alkmaar-weeronline@cal
@@ -2644,25 +2644,25 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 1°C)\n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 5.0mm (90%)\n☀️ UV-index
- : 0\n📍 weeronline.nl
+ 2°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 7.4mm (90%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 6.1mm (90%)\n☀️ UV-inde
+SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
+ 2°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 5.2mm (90%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-alkmaar-weeronline@cal
@@ -2670,12 +2670,12 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 5.7mm (90%)\n☀️ UV-index:
+ 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 5.5mm (90%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-alkmaar-weeronline@cal
@@ -2683,12 +2683,12 @@ DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 5.0mm (90%)\n☀️ UV-index:
+ 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 5.5mm (90%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-alkmaar-weeronline@cal
@@ -2696,25 +2696,25 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 3.9mm (85%)\n☀️ UV-index:
+ 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 4.2mm (85%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-alkmaar-weeronline@cal
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 3.3mm (80%)\n☀️ UV-inde
+SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
+ 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-alkmaar-weeronline@cal
@@ -2722,11 +2722,11 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 3.5mm (80%)\n☀️ UV-index
- : 0\n📍 weeronline.nl
+ 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 3.6mm (80%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261209T183718Z
-LAST-MODIFIED:20261209T183718Z
+DTSTAMP:20261210T052539Z
+LAST-MODIFIED:20261210T052539Z
 END:VEVENT
 END:VCALENDAR
