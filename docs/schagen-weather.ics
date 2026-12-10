@@ -2501,12 +2501,12 @@ DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🌧️ 11°C · Bewolkt en enige tijd regen
 DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 1°C)\n
- 💨 Wind: W 5 bft\n🌧️ Neerslag: 7.6mm (95%)\n☀️ UV-index: 0\n
+ 💨 Wind: W 5 bft\n🌧️ Neerslag: 8.3mm (95%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-schagen-weeronline@cal
@@ -2518,8 +2518,8 @@ DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 8°C (voelt al
  ex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-schagen-weeronline@cal
@@ -2527,64 +2527,64 @@ DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- -1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 1.0mm (35%)\n☀️ UV-index
- : 0\n📍 weeronline.nl
+ 0°C)\n💨 Wind: WNW 3 bft\n🌧️ Neerslag: 1.2mm (45%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:🌧️ 10°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 10°C (voelt als -1°C)\
- n💨 Wind: WNW 4 bft\n🌧️ Neerslag: 4.2mm (85%)\n☀️ UV-index: 0\n
- 📍 weeronline.nl
+SUMMARY:🌧️ 10°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 10°C (voelt als
+  0°C)\n💨 Wind: NW 5 bft\n🌧️ Neerslag: 5.2mm (90%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:🌧️ 9°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 9°C (voelt als 3°C)\n
- 💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-index: 0\n
+SUMMARY:🌦️ 9°C · Bewolkt\, grijs en druilerig
+DESCRIPTION:Bewolkt\, grijs en druilerig\n\n🌡️ 9°C (voelt als 1°C)\n
+ 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 2.7mm (75%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:🌧️ 11°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 4°C)\n
- 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 3.1mm (80%)\n☀️ UV-index: 0\n
+SUMMARY:🌦️ 11°C · Bewolkt\, grijs en druilerig
+DESCRIPTION:Bewolkt\, grijs en druilerig\n\n🌡️ 11°C (voelt als 10°C)
+ \n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 3.0mm (75%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:🌧️ 11°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 11°C (voelt als 4°C)\n
- 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 6.1mm (90%)\n☀️ UV-index: 0\n
- 📍 weeronline.nl
+SUMMARY:🌧️ 11°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 11°C (voelt als
+  4°C)\n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 5.3mm (90%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-schagen-weeronline@cal
@@ -2592,12 +2592,12 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 3°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 5.7mm (90%)\n☀️ UV-inde
+ 2°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 6.3mm (90%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-schagen-weeronline@cal
@@ -2605,25 +2605,25 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 2°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 7.1mm (90%)\n☀️ UV-inde
+ 2°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 6.9mm (90%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 2°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 5.1mm (90%)\n☀️ UV-inde
+SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
+ 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 6.0mm (90%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-schagen-weeronline@cal
@@ -2631,12 +2631,12 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 5.3mm (90%)\n☀️ UV-index:
+ 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 4.9mm (85%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-schagen-weeronline@cal
@@ -2644,12 +2644,12 @@ DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 5.4mm (90%)\n☀️ UV-index:
+ 0°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-schagen-weeronline@cal
@@ -2657,37 +2657,50 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 4.0mm (85%)\n☀️ UV-index:
+ 1°C)\n💨 Wind: W 4 bft\n🌧️ Neerslag: 4.4mm (85%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 4.7mm (85%)\n☀️ UV-inde
+SUMMARY:🌧️ 7°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
+ 0°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 4.1mm (85%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-schagen-weeronline@cal
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: WZW 4 bft\n🌧️ Neerslag: 3.8mm (85%)\n☀️ UV-inde
- x: 0\n📍 weeronline.nl
+SUMMARY:🌧️ 7°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
+ 0°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 3.3mm (80%)\n☀️ UV-index
+ : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261210T052541Z
-LAST-MODIFIED:20261210T052541Z
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-schagen-weeronline@cal
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
+ 0°C)\n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 3.0mm (75%)\n☀️ UV-index
+ : 0\n📍 weeronline.nl
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTAMP:20261210T202939Z
+LAST-MODIFIED:20261210T202939Z
 END:VEVENT
 END:VCALENDAR
