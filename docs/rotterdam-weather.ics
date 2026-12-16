@@ -2632,12 +2632,12 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:☁️ 10°C · Uitgestrekte wolkenvelden\, amper zon
 DESCRIPTION:Uitgestrekte wolkenvelden\, amper zon\n\n🌡️ 10°C (voelt a
- ls 2°C)\n💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 0.2mm (5%)\n☀️ UV-in
+ ls 3°C)\n💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 0.1mm (5%)\n☀️ UV-in
  dex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-rotterdam-weeronline@cal
@@ -2645,51 +2645,51 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🌦️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 2°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 2.5mm (70%)\n☀️ UV-index
+ 3°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 2.8mm (75%)\n☀️ UV-index
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:☁️ 10°C · Uitgestrekte wolkenvelden\, amper zon
-DESCRIPTION:Uitgestrekte wolkenvelden\, amper zon\n\n🌡️ 10°C (voelt a
- ls 4°C)\n💨 Wind: Z 4 bft\n🌧️ Neerslag: 0.8mm (25%)\n☀️ UV-ind
- ex: 0\n📍 weeronline.nl
+SUMMARY:🌦️ 10°C · Bewolkt\, grijs en druilerig
+DESCRIPTION:Bewolkt\, grijs en druilerig\n\n🌡️ 10°C (voelt als 3°C)\
+ n💨 Wind: Z 4 bft\n🌧️ Neerslag: 1.4mm (50%)\n☀️ UV-index: 0\n
+ 📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🌧️ 9°C · Bewolkt en enige tijd regen
-DESCRIPTION:Bewolkt en enige tijd regen\n\n🌡️ 9°C (voelt als 2°C)\n
- 💨 Wind: ZZO 4 bft\n🌧️ Neerslag: 3.5mm (80%)\n☀️ UV-index: 0\n
+SUMMARY:🌦️ 9°C · Bewolkt\, grijs en druilerig
+DESCRIPTION:Bewolkt\, grijs en druilerig\n\n🌡️ 9°C (voelt als 2°C)\n
+ 💨 Wind: ZZO 4 bft\n🌧️ Neerslag: 2.8mm (75%)\n☀️ UV-index: 0\n
  📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:🌦️ 10°C · Bewolkt\, grijs en druilerig
-DESCRIPTION:Bewolkt\, grijs en druilerig\n\n🌡️ 10°C (voelt als 4°C)\
- n💨 Wind: ZZO 4 bft\n🌧️ Neerslag: 1.9mm (60%)\n☀️ UV-index: 0\n
- 📍 weeronline.nl
+SUMMARY:🌦️ 10°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 10°C (voelt als
+  4°C)\n💨 Wind: ZO 3 bft\n🌧️ Neerslag: 1.0mm (35%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-rotterdam-weeronline@cal
@@ -2697,12 +2697,12 @@ DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🌦️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 2°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 1.6mm (55%)\n☀️ UV-inde
+ 2°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 1.9mm (60%)\n☀️ UV-inde
  x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-rotterdam-weeronline@cal
@@ -2710,12 +2710,12 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-index
- : 0\n📍 weeronline.nl
+ 1°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 5.7mm (90%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-rotterdam-weeronline@cal
@@ -2723,12 +2723,12 @@ DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 2.6mm (75%)\n☀️ UV-index:
+ 1°C)\n💨 Wind: W 3 bft\n🌧️ Neerslag: 1.8mm (60%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-rotterdam-weeronline@cal
@@ -2736,38 +2736,38 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:☁️ 8°C · Geregeld zon\, maar ook enkele wolken
 DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 8°C (voelt al
- s 1°C)\n💨 Wind: NW 3 bft\n🌧️ Neerslag: 1.0mm (30%)\n☀️ UV-ind
- ex: 0\n📍 weeronline.nl
+ s 1°C)\n💨 Wind: WZW 3 bft\n🌧️ Neerslag: 1.0mm (30%)\n☀️ UV-in
+ dex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:☁️ 7°C · Geregeld zon\, maar ook enkele wolken
-DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 7°C (voelt al
- s 0°C)\n💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 0.9mm (30%)\n☀️ UV-in
+SUMMARY:☁️ 8°C · Geregeld zon\, maar ook enkele wolken
+DESCRIPTION:Geregeld zon\, maar ook enkele wolken\n\n🌡️ 8°C (voelt al
+ s 1°C)\n💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 1.0mm (30%)\n☀️ UV-in
  dex: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🌧️ 7°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
- 0°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 3.2mm (80%)\n☀️ UV-index:
+SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
+ 1°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 1.4mm (50%)\n☀️ UV-index:
   0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-rotterdam-weeronline@cal
@@ -2775,25 +2775,25 @@ DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌦️ 8°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 0°C)\n💨 Wind: Z 3 bft\n🌧️ Neerslag: 2.5mm (75%)\n☀️ UV-index:
-  0\n📍 weeronline.nl
+ 0°C)\n💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 2.5mm (70%)\n☀️ UV-inde
+ x: 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:🌧️ 8°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 8°C (voelt als 
- 0°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 3.0mm (80%)\n☀️ UV-index
+SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
+ 1°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 3.9mm (85%)\n☀️ UV-index
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-rotterdam-weeronline@cal
@@ -2801,24 +2801,24 @@ DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🌧️ 9°C · Buien met regen\, maar soms ook zon
 DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
- 1°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 3.9mm (85%)\n☀️ UV-index
+ 2°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 3.9mm (85%)\n☀️ UV-index
  : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-rotterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:🌦️ 7°C · Buien met regen\, maar soms ook zon
-DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 7°C (voelt als 
- 0°C)\n💨 Wind: ZZW 3 bft\n🌧️ Neerslag: 1.8mm (60%)\n☀️ UV-inde
- x: 0\n📍 weeronline.nl
+SUMMARY:🌦️ 9°C · Buien met regen\, maar soms ook zon
+DESCRIPTION:Buien met regen\, maar soms ook zon\n\n🌡️ 9°C (voelt als 
+ 1°C)\n💨 Wind: ZW 3 bft\n🌧️ Neerslag: 2.7mm (75%)\n☀️ UV-index
+ : 0\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261215T114752Z
-LAST-MODIFIED:20261215T114752Z
+DTSTAMP:20261216T005205Z
+LAST-MODIFIED:20261216T005205Z
 END:VEVENT
 END:VCALENDAR
