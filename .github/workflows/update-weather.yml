@@ -30,7 +30,7 @@ jobs:
 
       - name: Commit and push if changed
         run: |
-          git add docs/
+          git add docs/ trips.json
           if git diff --staged --quiet; then
             echo "No changes to push."
             exit 0
