@@ -62,6 +62,20 @@ def _trip_events(trip, city):
 today = datetime.now().strftime("%Y%m%d")
 trips = _load_trips()
 
+# Drop trips that ended before today (i.e. from the day after the last day).
+# Their days stay in the calendar as normal past events.
+iso_today = datetime.now().strftime("%Y-%m-%d")
+active = [t for t in trips if t["to"] >= iso_today]
+if len(active) != len(trips):
+    for t in trips:
+        if t not in active:
+            print(f"trip {t['name']} ended {t['to']}: removed from trips.json",
+                  file=sys.stderr)
+    with open(TRIPS, "w", encoding="utf-8") as f:
+        json.dump(active, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    trips = active
+
 for city in CITIES:
     out      = os.path.join(DOCS, f"{city}-weather.ics")
     existing = _read_events(out)
