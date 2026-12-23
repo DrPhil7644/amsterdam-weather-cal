@@ -1,0 +1,16 @@
+[
+  {
+    "calendar": "rotterdam",
+    "name": "Marbella",
+    "url_base": "https://www.weeronline.nl/Europa/Spanje/Marbella/4130487",
+    "from": "2027-02-28",
+    "to": "2027-03-08"
+  },
+  {
+    "calendar": "rotterdam",
+    "name": "Koh Samui",
+    "url_base": "https://www.weeronline.nl/Azie/Thailand/Ko-Samui/3285026",
+    "from": "2027-06-01",
+    "to": "2027-06-17"
+  }
+]
