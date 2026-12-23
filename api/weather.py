@@ -59,10 +59,73 @@ def _fetch_next_data(url):
     return json.loads(max(scripts, key=len))
 
 
+def _describe_day(code, sun, ptype):
+    """Weeronline stopped sending a text description (Dec 2026), so build a
+    short Dutch one (plus emoji) from the icon code and sunshine percentage.
+    Icon code looks like 'S030R200': cloud digit at [2], then R1/R2 = rain
+    intensity, T = thunder."""
+    c = (code or "").upper()
+    sun = sun or 0
+    rain = 0
+    m = re.search(r"R(\d)", c[3:])
+    if m:
+        rain = int(m.group(1)) or 1
+    if "T" in c[3:]:
+        return "⛈️", "Buien met kans op onweer"
+    if rain and ptype in ("snow", "sleet", "hail"):
+        return "❄️", {"snow": "Sneeuw", "sleet": "Natte sneeuw",
+                      "hail": "Buien met hagel"}[ptype]
+    if rain >= 2:
+        if sun >= 40:
+            return "🌦️", "Zon en regelmatig buien"
+        return "🌧️", "Bewolkt met regen"
+    if rain == 1:
+        if sun >= 40:
+            return "🌦️", "Zon met af en toe een bui"
+        if sun >= 20:
+            return "🌦️", "Wisselend bewolkt met een enkele bui"
+        return "🌧️", "Bewolkt met af en toe lichte regen"
+    if sun >= 70:
+        return "☀️", "Zonnig"
+    if sun >= 40:
+        return "🌤️", "Zon en wolken"
+    if sun >= 20:
+        return "⛅", "Wisselend bewolkt"
+    return "☁️", "Bewolkt"
+
+
 def _fetch_forecast(city="amsterdam"):
+    """Return days in the legacy field layout used by _build_ics and
+    sync_to_apple_calendar.py."""
     url = CITIES[city]["url_base"] + "/weersverwachting-14dagen"
     data = _fetch_next_data(url)
-    return data["props"]["pageProps"]["forecastData"]["Fullday"]["Dorp"]
+    fd = data["props"]["pageProps"]["forecastData"]
+    if "Fullday" in fd:  # old page layout (before Dec 2026)
+        return fd["Fullday"]["Dorp"]
+
+    # new layout: forecastData.days / .dayparts
+    afternoon = {p["date"]: p for p in fd.get("dayparts", {}).get("Dorp", [])
+                 if p.get("name") == "afternoon"}
+    days = []
+    for d in fd["days"]["Dorp"]:
+        emoji, text = _describe_day(d.get("icon"), d.get("sunshinePercentage"),
+                                    d.get("precipitationType"))
+        days.append({
+            "ValidDay":   d["date"],
+            "TNTN":       d.get("minTemperature", "?"),
+            "TXTX":       d.get("maxTemperature", "?"),
+            "RRRR":       d.get("precipitation") or 0,
+            "RRRK":       d.get("precipitationProbability") or 0,
+            "DDDD":       d.get("windDirection", ""),
+            "FFFF_BFT":   d.get("windBeaufort", 0),
+            "UVINDEX":    d.get("maxUvIndex") or d.get("uvIndex") or "",
+            "WXCO_TEXT":  text,
+            "WXCO_WOL":   d.get("icon", ""),
+            "EMOJI":      emoji,
+            "FEELS_LIKE": afternoon.get(d["date"], {}).get(
+                              "feelsLike", d.get("maxTemperature", "")),
+        })
+    return days
 
 
 def _fetch_pollen(city="amsterdam"):
@@ -142,7 +205,7 @@ def _build_ics(days, pollen=None, past_events=None, city="amsterdam"):
         dt_start = f"{y}{mo}{dy}"
         dt_end = (datetime(int(y), int(mo), int(dy)) + timedelta(days=1)).strftime("%Y%m%d")
 
-        emoji       = _icon_emoji(d.get("WXCO_WOL", "s0000000"))
+        emoji       = d.get("EMOJI") or _icon_emoji(d.get("WXCO_WOL", "s0000000"))
         tn          = d.get("TNTN", "?")
         tx          = d.get("TXTX", "?")
         rain        = d.get("RRRR") or 0
