@@ -124,6 +124,8 @@ def _fetch_forecast(city="amsterdam"):
             "EMOJI":      emoji,
             "FEELS_LIKE": afternoon.get(d["date"], {}).get(
                               "feelsLike", d.get("maxTemperature", "")),
+            "HUMIDITY":   d.get("humidity"),
+            "SUN_PCT":    d.get("sunshinePercentage"),
         })
     return days
 
