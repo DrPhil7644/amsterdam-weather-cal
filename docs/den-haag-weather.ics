@@ -2537,13 +2537,13 @@ BEGIN:VEVENT
 UID:2026-12-26-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:🌧️ 12°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 12°C (voelt als 9°C)\n💨 Wind:
-  ZZW 5 bft\n🌧️ Neerslag: 3.2mm (80%)\n📍 weeronline.nl
+SUMMARY:🌧️ 11°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 11°C (voelt als 8°C)\n💨 Wind:
+  ZZW 5 bft\n🌧️ Neerslag: 3.3mm (80%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-den-haag-weeronline@cal
@@ -2551,59 +2551,59 @@ DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🌦️ 9°C · Zon met af en toe een bui
 DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 9°C (voelt als 6°C)\n
- 💨 Wind: ZW 5 bft\n🌧️ Neerslag: 1.6mm (55%)\n📍 weeronline.nl
+ 💨 Wind: ZW 5 bft\n🌧️ Neerslag: 1.1mm (40%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:🌦️ 11°C · Zon met af en toe een bui
-DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 11°C (voelt als 8°C)\n
- 💨 Wind: W 5 bft\n🌧️ Neerslag: 1.9mm (60%)\n📍 weeronline.nl
+SUMMARY:☀️ 11°C · Zonnig
+DESCRIPTION:Zonnig\n\n🌡️ 11°C (voelt als 7°C)\n💨 Wind: WNW 5 bft\
+ n🌧️ Neerslag: 0.6mm (20%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:🌦️ 10°C · Zon met af en toe een bui
-DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 10°C (voelt als 7°C)\n
- 💨 Wind: ZW 5 bft\n🌧️ Neerslag: 2.9mm (75%)\n📍 weeronline.nl
+SUMMARY:🌤️ 10°C · Zon en wolken
+DESCRIPTION:Zon en wolken\n\n🌡️ 10°C (voelt als 6°C)\n💨 Wind: ZW 
+ 5 bft\n🌧️ Neerslag: 0.6mm (20%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:🌦️ 9°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 9°C (voelt als 5°C)\n💨 
- Wind: WZW 5 bft\n🌧️ Neerslag: 9.3mm (95%)\n📍 weeronline.nl
+SUMMARY:🌧️ 10°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 10°C (voelt als 6°C)\n💨 Wind:
+  ZW 6 bft\n🌧️ Neerslag: 13.8mm (95%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:🌦️ 7°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
- Wind: W 4 bft\n🌧️ Neerslag: 7.5mm (95%)\n📍 weeronline.nl
+SUMMARY:🌦️ 6°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 6°C (voelt als 2°C)\n💨 
+ Wind: ZW 5 bft\n🌧️ Neerslag: 9.6mm (95%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-den-haag-weeronline@cal
@@ -2611,108 +2611,120 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🌦️ 7°C · Zon en regelmatig buien
 DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
- Wind: W 4 bft\n🌧️ Neerslag: 7.5mm (95%)\n📍 weeronline.nl
+ Wind: W 4 bft\n🌧️ Neerslag: 8.1mm (95%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:🌧️ 7°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 7°C (voelt als 3°C)\n💨 Wind: 
- ZW 4 bft\n🌧️ Neerslag: 7.2mm (90%)\n☀️ UV-index: 1\n📍 weeronli
- ne.nl
+SUMMARY:🌦️ 7°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
+ Wind: ZW 4 bft\n🌧️ Neerslag: 6.3mm (90%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:🌦️ 8°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 8°C (voelt als 5°C)\n💨 
- Wind: WZW 4 bft\n🌧️ Neerslag: 5.5mm (90%)\n☀️ UV-index: 1\n📍 w
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 8°C (voelt als 4°C)\n💨 
+ Wind: WZW 4 bft\n🌧️ Neerslag: 4.8mm (85%)\n☀️ UV-index: 1\n📍 w
  eeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:🌦️ 8°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 8°C (voelt als 5°C)\n💨 
- Wind: W 4 bft\n🌧️ Neerslag: 4.9mm (85%)\n📍 weeronline.nl
+SUMMARY:🌦️ 7°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 4°C)\n💨 
+ Wind: ZW 4 bft\n🌧️ Neerslag: 4.2mm (85%)\n☀️ UV-index: 1\n📍 we
+ eronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:🌧️ 7°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 7°C (voelt als 4°C)\n💨 Wind: 
- WZW 4 bft\n🌧️ Neerslag: 6.4mm (90%)\n📍 weeronline.nl
+SUMMARY:🌦️ 7°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
+ Wind: WZW 4 bft\n🌧️ Neerslag: 4.6mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:🌦️ 9°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 9°C (voelt als 5°C)\n💨 
- Wind: W 4 bft\n🌧️ Neerslag: 4.7mm (85%)\n📍 weeronline.nl
+SUMMARY:🌧️ 8°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 4°C)\n💨 Wind: 
+ WZW 4 bft\n🌧️ Neerslag: 5.8mm (90%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:🌧️ 9°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 9°C (voelt als 6°C)\n💨 Wind: 
- ZW 4 bft\n🌧️ Neerslag: 4.6mm (85%)\n📍 weeronline.nl
+SUMMARY:🌧️ 8°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 5°C)\n💨 Wind: 
+ WZW 4 bft\n🌧️ Neerslag: 5.1mm (90%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:🌦️ 9°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 9°C (voelt als 5°C)\n💨 
- Wind: ZW 4 bft\n🌧️ Neerslag: 4.2mm (85%)\n📍 weeronline.nl
+SUMMARY:🌧️ 9°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 9°C (voelt als 6°C)\n💨 Wind: 
+ WZW 4 bft\n🌧️ Neerslag: 3.9mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-den-haag-weeronline@cal
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:🌦️ 9°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 9°C (voelt als 5°C)\n💨 
- Wind: WZW 4 bft\n🌧️ Neerslag: 4.9mm (85%)\n📍 weeronline.nl
+SUMMARY:🌧️ 9°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 9°C (voelt als 6°C)\n💨 Wind: 
+ WZW 4 bft\n🌧️ Neerslag: 4.3mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261225T202218Z
-LAST-MODIFIED:20261225T202218Z
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-den-haag-weeronline@cal
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:🌦️ 8°C · Zon met af en toe een bui
+DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 8°C (voelt als 5°C)\n
+ 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 1.4mm (50%)\n📍 weeronline.nl
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTAMP:20261226T112356Z
+LAST-MODIFIED:20261226T112356Z
 END:VEVENT
 END:VCALENDAR
