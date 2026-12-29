@@ -2797,12 +2797,12 @@ UID:2026-12-29-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⛅ 10°C · Wisselend bewolkt
-DESCRIPTION:Wisselend bewolkt\n\n🌡️ 10°C (voelt als 6°C)\n💨 Wind:
-  WZW 4 bft\n🌧️ Neerslag: 0.6mm (20%)\n📍 weeronline.nl
+DESCRIPTION:Wisselend bewolkt\n\n🌡️ 10°C (voelt als 7°C)\n💨 Wind:
+  WZW 4 bft\n🌧️ Neerslag: 0.9mm (30%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-amsterdam-weeronline@cal
@@ -2810,11 +2810,11 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🌧️ 10°C · Bewolkt met regen
 DESCRIPTION:Bewolkt met regen\n\n🌡️ 10°C (voelt als 7°C)\n💨 Wind:
-  ZW 5 bft\n🌧️ Neerslag: 10.7mm (95%)\n📍 weeronline.nl
+  ZW 4 bft\n🌧️ Neerslag: 11.8mm (95%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-amsterdam-weeronline@cal
@@ -2822,47 +2822,47 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🌦️ 7°C · Zon en regelmatig buien
 DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
- Wind: WZW 5 bft\n🌧️ Neerslag: 4.9mm (85%)\n📍 weeronline.nl
+ Wind: WZW 5 bft\n🌧️ Neerslag: 5.2mm (90%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:🌧️ 6°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 6°C (voelt als 2°C)\n💨 Wind: 
+SUMMARY:🌧️ 5°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 5°C (voelt als 1°C)\n💨 Wind: 
  ZZW 4 bft\n🌧️ Neerslag: 6.7mm (90%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:🌦️ 8°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 8°C (voelt als 4°C)\n💨 
- Wind: W 4 bft\n🌧️ Neerslag: 7.1mm (90%)\n📍 weeronline.nl
+SUMMARY:🌦️ 6°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 6°C (voelt als 3°C)\n💨 
+ Wind: WZW 3 bft\n🌧️ Neerslag: 4.5mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-03-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:🌦️ 7°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
- Wind: WNW 4 bft\n🌧️ Neerslag: 3.8mm (85%)\n📍 weeronline.nl
+SUMMARY:🌦️ 6°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 6°C (voelt als 2°C)\n💨 
+ Wind: WNW 4 bft\n🌧️ Neerslag: 3.5mm (80%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-04-amsterdam-weeronline@cal
@@ -2870,73 +2870,74 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:🌦️ 5°C · Zon met af en toe een bui
 DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 5°C (voelt als 1°C)\n
- 💨 Wind: ZZW 4 bft\n🌧️ Neerslag: 2.5mm (70%)\n📍 weeronline.nl
+ 💨 Wind: Z 3 bft\n🌧️ Neerslag: 1.5mm (50%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:🌦️ 6°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 6°C (voelt als 2°C)\n💨 
- Wind: ZW 4 bft\n🌧️ Neerslag: 4.9mm (85%)\n📍 weeronline.nl
+SUMMARY:🌦️ 5°C · Zon en regelmatig buien
+DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 5°C (voelt als 1°C)\n💨 
+ Wind: ZW 4 bft\n🌧️ Neerslag: 3.8mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:🌦️ 7°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 7°C (voelt als 3°C)\n💨 
- Wind: WZW 4 bft\n🌧️ Neerslag: 4.1mm (85%)\n☀️ UV-index: 1\n📍 w
- eeronline.nl
+SUMMARY:🌦️ 7°C · Zon met af en toe een bui
+DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 7°C (voelt als 3°C)\n
+ 💨 Wind: WZW 4 bft\n🌧️ Neerslag: 2.6mm (75%)\n☀️ UV-index: 1\n
+ 📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:🌦️ 8°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 8°C (voelt als 4°C)\n💨 
- Wind: W 4 bft\n🌧️ Neerslag: 3.6mm (80%)\n☀️ UV-index: 1\n📍 wee
- ronline.nl
+SUMMARY:🌧️ 7°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 7°C (voelt als 4°C)\n💨 Wind: 
+ ZW 4 bft\n🌧️ Neerslag: 3.4mm (80%)\n☀️ UV-index: 1\n📍 weeronli
+ ne.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:🌧️ 8°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 5°C)\n💨 Wind: 
- WZW 4 bft\n🌧️ Neerslag: 3.0mm (75%)\n📍 weeronline.nl
+SUMMARY:🌦️ 8°C · Wisselend bewolkt met een enkele bui
+DESCRIPTION:Wisselend bewolkt met een enkele bui\n\n🌡️ 8°C (voelt als
+  4°C)\n💨 Wind: ZW 4 bft\n🌧️ Neerslag: 2.2mm (70%)\n📍 weeronlin
+ e.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:🌧️ 8°C · Bewolkt met regen
-DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 5°C)\n💨 Wind: 
- ZW 4 bft\n🌧️ Neerslag: 3.2mm (80%)\n📍 weeronline.nl
+SUMMARY:🌧️ 9°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 9°C (voelt als 5°C)\n💨 Wind: 
+ ZW 4 bft\n🌧️ Neerslag: 3.7mm (80%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-amsterdam-weeronline@cal
@@ -2944,34 +2945,46 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🌧️ 8°C · Bewolkt met regen
 DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 5°C)\n💨 Wind: 
- ZW 4 bft\n🌧️ Neerslag: 3.1mm (80%)\n📍 weeronline.nl
+ ZW 4 bft\n🌧️ Neerslag: 3.9mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:🌦️ 8°C · Zon en regelmatig buien
-DESCRIPTION:Zon en regelmatig buien\n\n🌡️ 8°C (voelt als 5°C)\n💨 
- Wind: ZW 3 bft\n🌧️ Neerslag: 3.5mm (80%)\n📍 weeronline.nl
+SUMMARY:🌧️ 8°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 5°C)\n💨 Wind: 
+ ZW 3 bft\n🌧️ Neerslag: 4.5mm (85%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-amsterdam-weeronline@cal
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:🌦️ 8°C · Zon met af en toe een bui
-DESCRIPTION:Zon met af en toe een bui\n\n🌡️ 8°C (voelt als 4°C)\n
- 💨 Wind: ZW 4 bft\n🌧️ Neerslag: 2.4mm (70%)\n📍 weeronline.nl
+SUMMARY:🌧️ 8°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 4°C)\n💨 Wind: 
+ ZW 4 bft\n🌧️ Neerslag: 3.3mm (80%)\n📍 weeronline.nl
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-DTSTAMP:20261229T000145Z
-LAST-MODIFIED:20261229T000145Z
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-amsterdam-weeronline@cal
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🌧️ 8°C · Bewolkt met regen
+DESCRIPTION:Bewolkt met regen\n\n🌡️ 8°C (voelt als 5°C)\n💨 Wind: 
+ ZW 4 bft\n🌧️ Neerslag: 3.4mm (80%)\n📍 weeronline.nl
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+DTSTAMP:20261229T131413Z
+LAST-MODIFIED:20261229T131413Z
 END:VEVENT
 END:VCALENDAR
